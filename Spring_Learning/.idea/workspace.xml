@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5fcb07f0-bcf0-4117-803f-9814475200b5" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../sq-ch2-ex2/src/main/java/config/ProjectConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../sq-ch2-ex2/src/main/java/main/Parrot.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../sq-ch2-ex3/src/main/java/Config/ProjectConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/controller/GlobalExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/controller/TaskController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/domain/CreateTaskRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/domain/dto/CreateTaskRequestDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/domain/dto/ErrorDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/domain/dto/TaskDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/domain/entity/Task.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/domain/entity/TaskPriority.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/domain/entity/TaskStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/mapper/TaskMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/mapper/impl/TaskMapperImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/repository/TaskRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/service/TaskService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Springboot_Projects/Task-App/task/src/main/java/com/devtiro/task/service/impl/TaskServiceImpl.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../../" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="7.573809861595761E-109" />
+      <entry key="S2" value="1.4591052025944815E-27" />
+      <entry key="S5" value="2.7751508299010136E-11" />
+      <entry key="S10" value="7.444739126955094E-6" />
+      <entry key="S30" value="0.03663239616923649" />
+      <entry key="S60" value="0.46927445670168405" />
+      <entry key="M2" value="2.1049426849265456" />
+      <entry key="M5" value="5.5863920814384675" />
+      <entry key="M10" value="7.819883655128344" />
+      <entry key="M15" value="8.75729398627866" />
+      <entry key="M30" value="9.81226869900412" />
+      <entry key="H1" value="10.388515026036432" />
+      <entry key="H2" value="10.689717541722748" />
+      <entry key="H4" value="10.843706424099336" />
+      <entry key="D1" value="10.973789527604007" />
+      <entry key="W1" value="10.996251671000193" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000001461937" />
+      <entry key="S30" value="1.0005267964826277" />
+      <entry key="S60" value="1.022952047460471" />
+      <entry key="M2" value="1.151499331551235" />
+      <entry key="M5" value="1.470071895654878" />
+      <entry key="M10" value="1.6856178933304455" />
+      <entry key="M15" value="1.7775376522013167" />
+      <entry key="M30" value="1.8817809547735291" />
+      <entry key="H1" value="1.9390319242568537" />
+      <entry key="H2" value="1.9690365959327094" />
+      <entry key="H4" value="1.9843965643645398" />
+      <entry key="D1" value="1.9973823569261306" />
+      <entry key="W1" value="1.999625630794787" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.726334915006219E-4" />
+      <entry key="MS500" value="0.1767766952966369" />
+      <entry key="S2" value="0.6484197773255048" />
+      <entry key="S5" value="0.8408964152807828" />
+      <entry key="S10" value="0.9170113905841218" />
+      <entry key="S30" value="1.0083348404773527" />
+      <entry key="S60" value="1.471723016429259" />
+      <entry key="M2" value="3.2274433592793015" />
+      <entry key="M5" value="7.0244862893165445" />
+      <entry key="M10" value="9.48224085623357" />
+      <entry key="M15" value="10.517213969515236" />
+      <entry key="M30" value="11.684030798786726" />
+      <entry key="H1" value="12.322202490505962" />
+      <entry key="H2" value="12.655993746097975" />
+      <entry key="H4" value="12.826700179310377" />
+      <entry key="D1" value="12.970934892545039" />
+      <entry key="W1" value="12.995843367007744" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LzfW1RSbRKhcbk6XJwP2ECa8HM" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Study_Resources/Spring/Spring_Learning&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;D:/Study_Resources/Spring/Spring_Learning/src/main/java/org/example/Main.java&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="main" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5fcb07f0-bcf0-4117-803f-9814475200b5" name="Changes" comment="" />
+      <created>1794461859674</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794461859674</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
