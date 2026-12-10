@@ -1,6 +1,6 @@
 package Config;
 
-import main.Beans.Parrot;
+import main.Parrot;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
@@ -25,6 +25,13 @@ public class ProjectConfig {
     Parrot parrot3() {
         var p = new Parrot();
         p.setName("Riki");
+        return p;
+    }
+
+    @Bean
+    Parrot parrot4() {
+        Parrot p = new Parrot();
+        p.setName("Chiki");
         return p;
     }
 }

@@ -1,4 +1,4 @@
-package main.Beans;
+package main;
 
 public class Parrot {
     public String getName() {

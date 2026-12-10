@@ -1,7 +1,6 @@
 package main;
 
 import Config.ProjectConfig;
-import main.Beans.Parrot;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
 public class Main {
@@ -10,8 +9,7 @@ public class Main {
 
         var context = new AnnotationConfigApplicationContext(ProjectConfig.class);
 
-        Parrot p = context.getBean("Parrot2"Parrot.class);
-
+        Parrot p = context.getBean("parrot4", Parrot.class);
         System.out.println(p.getName());
     }
 }
